@@ -1,0 +1,114 @@
+<%= layout("/layouts/boilerplate") %>
+
+<div class="row mt-5">
+  <div class="col-8 offset-2 ">
+    <h2 class="mb-2">Get in touch</h2>
+    <p class="text-muted mb-4">Fill out the form and our team will get back to you within 1 business day.</p>
+    
+  <form action="/contact" method="POST" novalidate class="needs-validation" id="contactForm">
+      <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <input
+          type="text"
+          name="name"
+          placeholder="Name"
+          class="form-control"
+          id="name"
+          autocomplete="name"
+          required
+        />
+        <div class="valid-feedback">
+          Name Looks good!
+        </div>
+      </div>
+ 
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          class="form-control"
+          id="email"
+          autocomplete="email"
+          inputmode="email"
+          required
+        />
+        <div class="invalid-feedback">
+          Please enter a email
+        </div> 
+        
+      </div>
+
+      <div class="mb-3">
+        <label for="phone" class="form-label">Phone</label>
+        <input
+          type="tel"
+          name="phone"
+          placeholder="Phone"
+          class="form-control"
+          id="phone"
+          autocomplete="tel"
+          inputmode="tel"
+          pattern="^[+0-9()\\-\\s]{7,}$"
+          aria-describedby="phoneHelp"
+          required
+        />
+        <div id="phoneHelp" class="form-text">Include country code if outside your country (e.g., +1 555 123 4567).</div>
+        <div class="invalid-feedback">
+          Please enter your Whatsapp Number
+        </div>
+      </div>
+
+
+      <div class="row">
+        <div class="mb-3 col-md-7">
+          <label for="service" class="form-label">Service Interested In</label>
+          <select name="service" id="service" class="form-control" required>
+            <option value="">Select a service</option>
+            <option value="google-ads">Google Ads</option>
+            <option value="social-media">Social Media Marketing</option>
+            <option value="seo">SEO & Content Marketing</option>
+            <option value="ecommerce">E-commerce Advertising</option>
+            <option value="app-marketing">App Marketing</option>
+            <option value="brand-campaigns">Brand Campaigns</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+  
+        <div class="mb-3 col-md-5">
+          <label for="company" class="form-label">Company Name</label>
+          <input
+            type="text"
+            name="company"
+            placeholder="company name(optional)"
+            class="form-control"
+            id="company"
+            autocomplete="organization"
+          /> 
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea
+          name="message"
+          id="message"
+          placeholder="Message"
+          class="form-control"
+          rows="5"
+          maxlength="500"
+          aria-describedby="messageHelp"
+          required
+        ></textarea>
+        <div id="messageHelp" class="form-text">Share your goals or challenges (max 500 characters).</div>
+        <div class="invalid-feedback">
+          Please enter a short description
+        </div>   
+      </div>
+
+      <button type="submit" class="btn btn-primary mb-4">Send message</button>
+      <!-- <p class="text-muted mt-3 mb-0">Prefer email? Reach us at <a href="mailto:hello@example.com">hello@example.com</a>.</p> -->
+    </form>
+  </div>
+</div>
